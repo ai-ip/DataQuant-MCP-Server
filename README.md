@@ -1,3 +1,5 @@
+[![ai-ip/DataQuant-MCP-Server MCP server](https://glama.ai/mcp/servers/ai-ip/DataQuant-MCP-Server/badges/score.svg)](https://glama.ai/mcp/servers/ai-ip/DataQuant-MCP-Server)
+
 # DataQuant MCP Server
 
 Remote [MCP](https://modelcontextprotocol.io) server for [DataQuant](https://app.dataquant.trade) — financial market data for **A-shares, US stocks, Hong Kong stocks, crypto, indices and ETFs**, plus macro indicators, in one schema.
